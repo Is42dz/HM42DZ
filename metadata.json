@@ -1,0 +1,6 @@
+{
+  "name": "متجر عرض المنتجات",
+  "description": "موقع إلكتروني احترافي متكامل لعرض المنتجات للزبائن مع ميزات السلة والتصفية والمساعد الذكي المدعوم بالذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
